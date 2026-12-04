@@ -52,16 +52,16 @@ The two totals differ by 514.18, which is exactly the 2006-02 revenue.
 ## Images
 
 ### Table relationships (EER diagram)
-![EER diagram of the tables used](03_outputs/Images/eer_diagram.png)
+![EER diagram of the tables used](03_outputs/images/eer_diagram.png)
 
 ### Q1: monthly revenue, running total, and change (Scenario A)
-![Monthly revenue Scenario A](03_outputs/Images/q1_monthly_scenario_a.png)
+![Monthly revenue Scenario A](03_outputs/images/q1_monthly_scenario_a.png)
 
 ### Q2: revenue by rental status
-![Revenue by rental status](03_outputs/Images/q2_rental_status.png)
+![Revenue by rental status](03_outputs/images/q2_rental_status.png)
 
 ### Q6: revenue per category
-![Revenue per category](03_outputs/Images/q6_category_revenue.png)
+![Revenue per category](03_outputs/images/q6_category_revenue.png)
 
 ## Folder structure
 
