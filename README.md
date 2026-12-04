@@ -94,7 +94,7 @@ Start with `06_outputs/executive_summary.md` for the findings, and `02_profiling
 2. Download the official Sakila sample database from https://dev.mysql.com/doc/index-other.html and load it (`sakila-schema.sql`, then `sakila-data.sql`).
 3. Run the SQL files in folder order. `04_shaping/views.sql` creates `v_payment_details`, the view used by the analysis files.
 
-The Sakila database is not included in this repository.
+The official Sakila sample database is included in 01_raw_data/sakila-db for convenience (source: dev.mysql.com)
 
 ## How this project was built
 I built this project as a learning exercise, following a structured workflow (explore, profile, clean, shape, analyze, report). I used an AI assistant as a guide to explain concepts and review my work, and I ran and checked every query myself against the database.
