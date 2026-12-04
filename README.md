@@ -66,35 +66,36 @@ The two totals differ by 514.18, which is exactly the 2006-02 revenue.
 ## Folder structure
 
 ```
-project_01_sakila/
-├── 01_explore/explore.sql
-├── 02_profiling/
-│   ├── profiling.sql
-│   └── profiling_notes.md
-├── 03_cleaning/cleaning.sql
-├── 04_shaping/views.sql
-├── 05_analysis/
-│   ├── scenario_a/q1_monthly.sql
-│   ├── scenario_b/q1_monthly.sql
-│   └── q2_to_q7.sql
-├── 06_outputs/
-│   ├── kpis.md
+sql-sakila-revenue-analysis/
+├── 01_raw_data/
+│   └── sakila-db/                  # official Sakila sample database
+├── 02_sql_scripts/
+│   ├── 01_Explore/01_explore.sql
+│   ├── 02_profiling/
+│   │   ├── 02_profiling.sql
+│   │   └── profiling_notes.md
+│   ├── 03_Cleaning/03_cleaning.sql
+│   ├── 04_ShapingViews/04_shapingviews.sql
+│   └── 05_analysis/
+│       ├── 05_analysis-q2_to_q7.sql
+│       ├── 05_analysis-scenario_a-q1_monthly.sql
+│       └── 05_analysis-scenario_b-q1_monthly.sql
+├── 03_outputs/
 │   ├── executive_summary.md
+│   ├── KPIs.md
 │   └── Images/
 └── README.md
 ```
 
-Start with `06_outputs/executive_summary.md` for the findings, and `02_profiling/profiling_notes.md` for the data issues.
+Start with `03_outputs/executive_summary.md` for the findings, and `02_sql_scripts/02_profiling/profiling_notes.md` for the data issues.
 
 ## SQL features used
 `JOIN` / `LEFT JOIN` (including anti-join), `GROUP BY` / `HAVING`, `CASE`, CTEs, window functions (`SUM() OVER`, `LAG`, `RANK`, `ROW_NUMBER`), views, `EXPLAIN`.
 
 ## How to reproduce
 1. Install MySQL 8 and MySQL Workbench.
-2. Download the official Sakila sample database from https://dev.mysql.com/doc/index-other.html and load it (`sakila-schema.sql`, then `sakila-data.sql`).
-3. Run the SQL files in folder order. `04_shaping/views.sql` creates `v_payment_details`, the view used by the analysis files.
-
-The official Sakila sample database is included in 01_raw_data/sakila-db for convenience (source: dev.mysql.com)
+2. Load the Sakila sample database from `01_raw_data/sakila-db` (schema file first, then data file). Source: https://dev.mysql.com/doc/index-other.html
+3. Run the SQL files in `02_sql_scripts` in folder order (01 to 05). `04_ShapingViews/04_shapingviews.sql` creates `v_payment_details`, the view used by the analysis files.
 
 ## How this project was built
 I built this project as a learning exercise, following a structured workflow (explore, profile, clean, shape, analyze, report). I used an AI assistant as a guide to explain concepts and review my work, and I ran and checked every query myself against the database.
